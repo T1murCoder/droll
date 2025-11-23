@@ -1,0 +1,63 @@
+# VS Code settings folder
+.vscode/
+
+# Project's build files
+build/
+cmake-build-debug
+
+# Logs
+*.log
+
+# Reports
+*.pdf
+*.docx
+
+# Media
+*.png
+*.jpg
+*.webm
+*.mp4
+*.mkv
+*.mp3
+
+# C++ .gitignore template below
+
+# Prerequisites
+*.d
+
+# Compiled Object files
+*.slo
+*.lo
+*.o
+*.obj
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Compiled Dynamic libraries
+*.so
+*.dylib
+*.dll
+
+# Fortran module files
+*.mod
+*.smod
+
+# Compiled Static libraries
+*.lai
+*.la
+*.a
+*.lib
+
+# Executables
+*.exe
+*.out
+*.app
+
+# Cache
+.cache
+
+# Clion
+
+.idea
